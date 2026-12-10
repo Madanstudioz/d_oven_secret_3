@@ -7,7 +7,7 @@ export const products = [
     category: "Cookies",
     description: "Freshly baked cookies with chocolate drizzle and chocolate chips.",
     image: "/images/cookie-gift-box.webp",
-    price: 499,
+    price: 1,
     unit: "per box",
     featured: true,
   },
