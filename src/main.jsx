@@ -6,7 +6,7 @@ import { products } from "./data/products";
 import "./styles.css";
 
 const WHATSAPP_NUMBER = "919123590806";
-const UPI_ID = "mathankumarr1998@oksbi";
+const UPI_ID = "amirthaalakshmi05@okaxis";
 const UPI_PAYEE = "D Oven Secret";
 const money = (n) => new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 2 }).format(n || 0);
 
